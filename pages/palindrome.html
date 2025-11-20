@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palindrome Checker – Word Explorer</title>
+    <link rel="stylesheet" href="palindrome.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <h1>Palindrome Checker</h1>
+      <p>Enter a word or phrase to see if it reads the same backward!</p>
+      <a href="../index.html" class="btn-back"
+        ><i class="fas fa-arrow-left"></i> Back to Home</a
+      >
+    </header>
+
+    <!-- Palindrome Checker Section -->
+    <main class="checker-container">
+      <div class="input-section">
+        <input
+          type="text"
+          id="wordInput"
+          placeholder="Type a word or phrase..."
+        />
+        <button id="checkBtn"><i class="fas fa-check"></i> Check</button>
+      </div>
+
+      <div class="result-section" id="result">
+        <!-- Result will appear here -->
+      </div>
+
+      <div class="example-section">
+        <h2>Example Palindrome Words</h2>
+        <ul id="exampleList">
+          <li>madam</li>
+          <li>racecar</li>
+          <li>level</li>
+          <li>rotor</li>
+          <li>deified</li>
+        </ul>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Crafted with ❤️ by S∆MIR</p>
+    </footer>
+
+    <script src="palindrome.js"></script>
+  </body>
+</html>

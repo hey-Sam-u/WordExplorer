@@ -1,0 +1,181 @@
+/* ============================= */
+/* Mystery Words Page Styles      */
+/* ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ============================= */
+/* Header Section                */
+/* ============================= */
+.header {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  background: linear-gradient(135deg, #654ea3, #eaafc8);
+  color: #fff;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  position: relative;
+}
+
+.header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  animation: fadeInDown 1s ease forwards;
+}
+
+.header p {
+  font-size: 1rem;
+  opacity: 0.85;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.btn-back {
+  position: absolute;
+  left: 1rem;
+  top: 1.5rem;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.btn-back:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+}
+
+/* ============================= */
+/* Main Section                  */
+/* ============================= */
+.mystery-container {
+  flex: 1;
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Generator Section */
+.generator-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.generator-section button {
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(135deg, #654ea3, #eaafc8);
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.generator-section button:hover {
+  background: linear-gradient(135deg, #eaafc8, #654ea3);
+  transform: scale(1.05);
+}
+
+.result {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #6a11cb;
+  min-height: 40px;
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+/* Example Section */
+.example-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+  text-align: center;
+  animation: fadeInDown 1s ease forwards;
+}
+
+.example-section ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  text-align: left;
+}
+
+.example-section ul li {
+  background: #fff;
+  padding: 0.8rem 1rem;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.example-section ul li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background: #f0f4f8;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* ============================= */
+/* Animations                    */
+/* ============================= */
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .example-section ul {
+    padding: 0 1rem;
+  }
+
+  .generator-section button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Word – Word Explorer</title>
+    <link rel="stylesheet" href="random.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <h1>Random Word Generator</h1>
+      <p>Get a surprise word from any category and expand your vocabulary!</p>
+      <a href="../index.html" class="btn-back"
+        ><i class="fas fa-arrow-left"></i> Back to Home</a
+      >
+    </header>
+
+    <!-- Random Word Section -->
+    <main class="random-container">
+      <div class="generator-section">
+        <button id="generateBtn">
+          <i class="fas fa-random"></i> Generate Random Word
+        </button>
+        <div id="randomResult" class="result"></div>
+      </div>
+
+      <div class="example-section">
+        <h2>Example Words</h2>
+        <ul id="randomList">
+          <li><strong>Madam</strong> (Palindrome)</li>
+          <li><strong>Gobsmacked</strong> (Funny)</li>
+          <li><strong>Susurrus</strong> (Mystery)</li>
+          <li>
+            <strong>The more you take, the more you leave behind.</strong> (Mind
+            Trick)
+          </li>
+          <li><strong>Racecar</strong> (Palindrome)</li>
+        </ul>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Crafted with ❤️ by S∆MIR</p>
+    </footer>
+
+    <script src="random.js"></script>
+  </body>
+</html>
